@@ -1,0 +1,10 @@
+# AANKH Dependencies
+# IMPORTANT: Requires Python 3.8 - 3.12 (MediaPipe not yet compatible with Python 3.13+)
+
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+screen-brightness-control>=0.20.0
+plyer>=2.1.0
+numpy>=1.24.0
+Pillow>=10.0.0
+psutil>=5.9.0
